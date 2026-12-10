@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">Memora</string>
+    <string name="subtitulo_app">Memorize as cores e repita a sequência antes que o tempo acabe.</string>
+    <string name="desc_logo">Logo do jogo com as quatro cores</string>
+
+    <!-- Tela inicial -->
+    <string name="rotulo_recorde">RECORDE LOCAL</string>
+    <string name="recorde_inicial">0</string>
+    <string name="rotulo_apelido">Apelido do jogador</string>
+    <string name="hint_apelido">Digite seu apelido</string>
+    <string name="btn_novo_jogo">Novo Jogo</string>
+    <string name="btn_historico">Histórico de Jogadas</string>
+    <string name="btn_voltar">Voltar</string>
+    <string name="erro_apelido_vazio">Digite um apelido para jogar</string>
+    <string name="erro_apelido_curto">O apelido precisa ter pelo menos 3 letras</string>
+
+    <!-- Níveis de dificuldade -->
+    <string name="rotulo_nivel">Nível de dificuldade</string>
+    <string name="nivel_facil">Fácil</string>
+    <string name="nivel_normal">Normal</string>
+    <string name="nivel_dificil">Difícil</string>
+    <string name="descricao_facil">Mais tempo e sequência lenta · pontos ×1</string>
+    <string name="descricao_normal">Tempo e velocidade médios · pontos ×1,5</string>
+    <string name="descricao_dificil">Pouco tempo e sequência rápida · pontos ×2</string>
+
+    <!-- Partida -->
+    <string name="jogador_formato">Jogador: %1$s · Nível %2$s</string>
+    <string name="erro_dados_invalidos">Não foi possível iniciar a partida</string>
+    <string name="rotulo_pontos">PONTOS</string>
+    <string name="rotulo_rodada">RODADA</string>
+    <string name="rotulo_tempo">TEMPO</string>
+    <string name="tempo_formato">%1$ds</string>
+    <string name="status_observe">Observe a sequência…</string>
+    <string name="status_sua_vez">Sua vez! Repita a sequência</string>
+    <string name="status_acertou">Boa! +%1$d de bônus pelo tempo</string>
+    <string name="status_errou">Cor errada!</string>
+    <string name="status_tempo_esgotado">O tempo acabou!</string>
+    <string name="desc_verde">Botão de cima, à esquerda</string>
+    <string name="desc_vermelho">Botão de cima, à direita</string>
+    <string name="desc_amarelo">Botão de baixo, à esquerda</string>
+    <string name="desc_azul">Botão de baixo, à direita</string>
+    <string name="btn_desistir">Desistir</string>
+
+    <!-- Personalizar -->
+    <string name="btn_personalizar">Personalizar</string>
+    <string name="titulo_personalizar">Personalizar</string>
+    <string name="subtitulo_personalizar">Escolha as cores dos botões do jogo</string>
+    <string name="desc_previa_tema">Prévia das cores do tema escolhido</string>
+    <string name="tema_neon">Neon</string>
+    <string name="tema_pastel">Pastel</string>
+    <string name="tema_acessivel">Acessível</string>
+    <string name="descricao_tema_neon">Cores vibrantes e brilhantes. É o visual padrão do Memora.</string>
+    <string name="descricao_tema_pastel">Cores suaves, mais leves para os olhos.</string>
+    <string name="descricao_tema_acessivel">Cores fáceis de diferenciar para quem tem daltonismo.</string>
+    <string name="btn_pronto">Pronto</string>
+    <string name="tema_salvo">Tema salvo!</string>
+
+    <!-- AlertDialog de pausa / desistência -->
+    <string name="pausa_titulo">Partida pausada</string>
+    <string name="pausa_mensagem">Quer continuar ou desistir? Se desistir, esta partida não será registrada.</string>
+    <string name="btn_continuar">Continuar</string>
+
+    <!-- AlertDialog de fim de partida -->
+    <string name="fim_titulo_erro">Fim de jogo: cor errada</string>
+    <string name="fim_titulo_tempo">Fim de jogo: tempo esgotado</string>
+    <string name="fim_mensagem">Pontuação final: %1$d\nNível: %4$s\nRodadas completas: %2$d\nDuração: %3$d s</string>
+    <string name="fim_novo_recorde">Novo recorde! Parabéns!</string>
+    <string name="fim_recorde_atual">Recorde atual: %1$d</string>
+    <string name="btn_jogar_novamente">Jogar Novamente</string>
+    <string name="btn_voltar_inicio">Voltar à Tela Inicial</string>
+
+    <!-- Envio ao WebService -->
+    <string name="envio_ok">Partida registrada no ranking online</string>
+    <string name="envio_falhou">Não foi possível enviar ao ranking online. O recorde local foi salvo.</string>
+
+    <!-- Histórico -->
+    <string name="titulo_historico">Histórico de Jogadas</string>
+    <string name="btn_recentes">Recentes</string>
+    <string name="btn_top10">Top 10</string>
+    <string name="historico_desc_recentes">As 10 partidas mais recentes do Memora</string>
+    <string name="historico_desc_top10">As 10 maiores pontuações do Memora</string>
+    <string name="historico_carregando">Carregando partidas…</string>
+    <string name="historico_vazio">Nenhuma partida registrada ainda.\nJogue uma partida para aparecer aqui!</string>
+    <string name="historico_erro">Não foi possível carregar o histórico.\nVerifique sua conexão e tente novamente.</string>
+    <string name="btn_tentar_novamente">Tentar novamente</string>
+    <string name="item_detalhes">%1$s · %2$d s de partida</string>
+    <string name="item_pontos">%1$d pts</string>
+    <string name="item_medalha">%1$dº</string>
+    <string name="desc_lista_partidas">Lista de partidas</string>
+    <string name="desc_carregando">Carregando partidas</string>
+    <string name="desc_item_partida">%1$s, %2$d pontos, partida de %3$s, duração %4$d segundos</string>
+    <string name="desc_item_partida_medalha">%1$dº lugar entre as partidas da lista. %2$s, %3$d pontos, partida de %4$s, duração %5$d segundos</string>
+</resources>

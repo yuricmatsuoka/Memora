@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="6dp"
+    android:background="@drawable/bg_painel"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:focusable="true"
+    android:padding="14dp">
+
+    <!-- Medalha (1º, 2º, 3º): só aparece nas 3 maiores pontuações da lista -->
+    <TextView
+        android:id="@+id/textMedalha"
+        android:importantForAccessibility="no"
+        android:layout_width="@dimen/tamanho_medalha"
+        android:layout_height="@dimen/tamanho_medalha"
+        android:background="@drawable/bg_medalha"
+        android:gravity="center"
+        android:textColor="@color/fundo"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:visibility="invisible"
+        tools:text="1º"
+        tools:visibility="visible" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textJogador"
+            android:importantForAccessibility="no"
+            style="@style/Texto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textStyle="bold"
+            tools:text="Yuri" />
+
+        <TextView
+            android:id="@+id/textDetalhes"
+            android:importantForAccessibility="no"
+            style="@style/Texto.Secundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="24/11/2026 · 60 s de partida" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textPontuacao"
+        android:importantForAccessibility="no"
+        style="@style/Texto.Valor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:textColor="@color/destaque"
+        tools:text="150 pts" />
+
+</LinearLayout>

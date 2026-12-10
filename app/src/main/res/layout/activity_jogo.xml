@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_tela"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".JogoActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/margem_tela">
+
+        <TextView
+            android:id="@+id/textJogador"
+            style="@style/Texto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            tools:text="Jogador: Yuri" />
+
+        <!-- Placar: pontos, rodada e tempo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_medio"
+            android:background="@drawable/bg_painel"
+            android:orientation="horizontal"
+            android:paddingVertical="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.Rotulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rotulo_pontos" />
+
+                <TextView
+                    android:id="@+id/textPontuacao"
+                    style="@style/Texto.Valor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/apoio"
+                    tools:text="120" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.Rotulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rotulo_rodada" />
+
+                <TextView
+                    android:id="@+id/textRodada"
+                    style="@style/Texto.Valor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="5" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.Rotulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rotulo_tempo" />
+
+                <TextView
+                    android:id="@+id/textTempo"
+                    style="@style/Texto.Valor"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="8s" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Barra do cronômetro: vai esvaziando conforme o tempo passa -->
+        <ProgressBar
+            android:id="@+id/progressTempo"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:layout_marginTop="@dimen/espaco_pequeno"
+            android:progressBackgroundTint="@color/borda"
+            android:progressTint="@color/destaque" />
+
+        <TextView
+            android:id="@+id/textStatus"
+            style="@style/Texto.Status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_medio"
+            android:gravity="center"
+            tools:text="Observe a sequência…" />
+
+        <!-- Os 4 botões coloridos em grade 2 x 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/espaco_medio"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/buttonVerde"
+                    style="@style/BotaoCor"
+                    android:backgroundTint="@color/verde_aceso"
+                    android:contentDescription="@string/desc_verde" />
+
+                <View
+                    android:id="@+id/buttonVermelho"
+                    style="@style/BotaoCor"
+                    android:backgroundTint="@color/vermelho_aceso"
+                    android:contentDescription="@string/desc_vermelho" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/buttonAmarelo"
+                    style="@style/BotaoCor"
+                    android:backgroundTint="@color/amarelo_aceso"
+                    android:contentDescription="@string/desc_amarelo" />
+
+                <View
+                    android:id="@+id/buttonAzul"
+                    style="@style/BotaoCor"
+                    android:backgroundTint="@color/azul_aceso"
+                    android:contentDescription="@string/desc_azul" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/buttonDesistir"
+            style="@style/Botao.Neon.Secundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_medio"
+            android:text="@string/btn_desistir" />
+
+    </LinearLayout>
+
+</LinearLayout>

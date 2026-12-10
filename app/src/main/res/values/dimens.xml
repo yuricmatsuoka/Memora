@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Espaçamentos -->
+    <dimen name="margem_tela">20dp</dimen>
+    <dimen name="espaco_pequeno">8dp</dimen>
+    <dimen name="espaco_medio">16dp</dimen>
+    <dimen name="espaco_grande">24dp</dimen>
+
+    <!-- Tamanhos -->
+    <dimen name="altura_botao">56dp</dimen>
+    <dimen name="tamanho_logo">140dp</dimen>
+    <dimen name="espaco_botoes_cor">6dp</dimen>
+    <dimen name="tamanho_medalha">40dp</dimen>
+</resources>

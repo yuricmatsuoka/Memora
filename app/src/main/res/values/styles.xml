@@ -1,0 +1,109 @@
+<resources>
+
+    <!-- Tema escuro fixo (sem DayNight) para os AlertDialogs também ficarem escuros -->
+    <style name="Theme.Memora" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/destaque</item>
+        <item name="colorPrimaryDark">@color/fundo</item>
+        <item name="colorAccent">@color/apoio</item>
+        <item name="android:windowBackground">@color/fundo</item>
+    </style>
+
+    <style name="Texto">
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Texto.Titulo" parent="Texto">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/destaque</item>
+    </style>
+
+    <style name="Texto.Secundario" parent="Texto">
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Texto.Recorde" parent="Texto">
+        <item name="android:textSize">36sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/apoio</item>
+    </style>
+
+    <style name="Texto.Rotulo" parent="Texto">
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="Texto.Valor" parent="Texto">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Texto.Status" parent="Texto">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/destaque</item>
+    </style>
+
+    <style name="Campo">
+        <item name="android:textColor">@color/texto</item>
+    </style>
+
+    <style name="Campo.Neon" parent="Campo">
+        <item name="android:textColorHint">@color/texto_suave</item>
+        <item name="android:background">@drawable/bg_campo</item>
+        <item name="android:padding">@dimen/espaco_medio</item>
+    </style>
+
+    <!-- Botões: cantos arredondados, sem sombra e texto sem caixa alta -->
+    <style name="Botao" parent="Widget.AppCompat.Button">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Botao.Neon" parent="Botao">
+        <item name="android:background">@drawable/bg_botao_principal</item>
+        <item name="android:textColor">@color/fundo</item>
+        <item name="android:minHeight">@dimen/altura_botao</item>
+    </style>
+
+    <style name="Botao.Neon.Secundario" parent="Botao">
+        <item name="android:background">@drawable/bg_botao_secundario</item>
+        <item name="android:textColor">@color/destaque</item>
+        <item name="android:minHeight">@dimen/altura_botao</item>
+    </style>
+
+    <!-- Os 4 botões coloridos da partida. Começam apagados (alpha 0.3) -->
+    <style name="BotaoCor">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">@dimen/espaco_botoes_cor</item>
+        <item name="android:background">@drawable/bg_botao_cor</item>
+        <item name="android:alpha">0.3</item>
+    </style>
+
+    <!-- Opções de tema na tela Personalizar (uma embaixo da outra) -->
+    <style name="OpcaoTema">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:buttonTint">@color/destaque</item>
+    </style>
+
+    <!-- Opções de nível na tela inicial (3 lado a lado) -->
+    <style name="OpcaoNivel">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:buttonTint">@color/destaque</item>
+    </style>
+
+</resources>

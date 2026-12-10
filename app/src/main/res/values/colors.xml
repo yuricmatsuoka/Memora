@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta Noite Neon -->
+    <color name="fundo">#0E1020</color>
+    <color name="card">#1A1D33</color>
+    <color name="destaque">#00E5FF</color>
+    <color name="apoio">#FF4FD8</color>
+    <color name="texto">#F2F4F7</color>
+    <color name="texto_suave">#A3A8C3</color>
+    <color name="borda">#2E3352</color>
+    <color name="erro">#FF5C5C</color>
+
+    <!-- Degradê do fundo das telas -->
+    <color name="fundo_topo">#1A1F45</color>
+
+    <!-- Efeito de toque nos botões -->
+    <color name="destaque_pressionado">#00B3C7</color>
+    <color name="card_pressionado">#262A47</color>
+
+    <!-- As 4 cores do jogo, em cada tema. Apagado = a mesma cor com transparência (alpha).
+         Ordem: cima-esquerda, cima-direita, baixo-esquerda, baixo-direita -->
+
+    <!-- Tema Neon (padrão) -->
+    <color name="verde_aceso">#3DFF8F</color>
+    <color name="vermelho_aceso">#FF4D6D</color>
+    <color name="amarelo_aceso">#FFE14D</color>
+    <color name="azul_aceso">#4DB8FF</color>
+
+    <!-- Tema Pastel -->
+    <color name="pastel_menta">#8FE3B5</color>
+    <color name="pastel_coral">#FF9E9E</color>
+    <color name="pastel_baunilha">#FFE29A</color>
+    <color name="pastel_lavanda">#B9A7FF</color>
+
+    <!-- Tema Acessível: cores da paleta Okabe-Ito, fáceis de diferenciar com daltonismo -->
+    <color name="acessivel_laranja">#E69F00</color>
+    <color name="acessivel_azul">#56B4E9</color>
+    <color name="acessivel_amarelo">#F0E442</color>
+    <color name="acessivel_rosa">#CC79A7</color>
+
+    <!-- Medalhas do histórico -->
+    <color name="ouro">#FFD54F</color>
+    <color name="prata">#CFD8DC</color>
+    <color name="bronze">#FFAB76</color>
+</resources>

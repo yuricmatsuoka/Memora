@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_tela"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".HistoricoActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/margem_tela">
+
+        <TextView
+            android:id="@+id/textTituloHistorico"
+            style="@style/Texto.Titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/titulo_historico" />
+
+        <TextView
+            android:id="@+id/textDescricaoLista"
+            style="@style/Texto.Secundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_pequeno"
+            android:gravity="center"
+            android:text="@string/historico_desc_recentes" />
+
+        <!-- Filtros: as cores do botão selecionado são trocadas no código -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_medio"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/buttonRecentes"
+                style="@style/Botao.Neon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/btn_recentes" />
+
+            <Button
+                android:id="@+id/buttonTop10"
+                style="@style/Botao.Neon.Secundario"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/espaco_pequeno"
+                android:layout_weight="1"
+                android:text="@string/btn_top10" />
+
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progressCarregando"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/espaco_medio"
+            android:contentDescription="@string/desc_carregando"
+            android:indeterminateTint="@color/destaque"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/textMensagem"
+            style="@style/Texto.Secundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_medio"
+            android:accessibilityLiveRegion="polite"
+            android:gravity="center"
+            android:visibility="gone"
+            tools:text="Nenhuma partida registrada ainda." />
+
+        <Button
+            android:id="@+id/buttonTentarNovamente"
+            style="@style/Botao.Neon.Secundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_medio"
+            android:text="@string/btn_tentar_novamente"
+            android:visibility="gone" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerPartidas"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/espaco_pequeno"
+            android:contentDescription="@string/desc_lista_partidas"
+            android:layout_weight="1"
+            tools:listitem="@layout/item_partida" />
+
+        <Button
+            android:id="@+id/buttonVoltar"
+            style="@style/Botao.Neon.Secundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_pequeno"
+            android:text="@string/btn_voltar" />
+
+    </LinearLayout>
+
+</LinearLayout>

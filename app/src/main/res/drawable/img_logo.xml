@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo: as 4 cores do jogo formando um círculo, com o centro escuro -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Verde: cima, esquerda -->
+    <path
+        android:fillColor="@color/verde_aceso"
+        android:pathData="M48,48 L48,4.04 A46,46 0 0,0 4.04,48 Z" />
+
+    <!-- Vermelho: cima, direita -->
+    <path
+        android:fillColor="@color/vermelho_aceso"
+        android:pathData="M52,48 L95.96,48 A46,46 0 0,0 52,4.04 Z" />
+
+    <!-- Amarelo: baixo, esquerda -->
+    <path
+        android:fillColor="@color/amarelo_aceso"
+        android:pathData="M48,52 L4.04,52 A46,46 0 0,0 48,95.96 Z" />
+
+    <!-- Azul: baixo, direita -->
+    <path
+        android:fillColor="@color/azul_aceso"
+        android:pathData="M52,52 L52,95.96 A46,46 0 0,0 95.96,52 Z" />
+
+    <!-- Centro escuro -->
+    <path
+        android:fillColor="@color/fundo"
+        android:pathData="M34,50 A16,16 0 1,1 66,50 A16,16 0 1,1 34,50 Z" />
+</vector>

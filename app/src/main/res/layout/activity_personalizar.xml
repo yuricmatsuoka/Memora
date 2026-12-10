@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_tela"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    tools:context=".PersonalizarActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/margem_tela">
+
+        <TextView
+            android:id="@+id/textTituloPersonalizar"
+            style="@style/Texto.Titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/titulo_personalizar" />
+
+        <TextView
+            android:id="@+id/textSubtituloPersonalizar"
+            style="@style/Texto.Secundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_pequeno"
+            android:gravity="center"
+            android:text="@string/subtitulo_personalizar" />
+
+        <!-- Prévia: o logo muda na hora para as cores do tema marcado -->
+        <ImageView
+            android:id="@+id/imagePrevia"
+            android:layout_width="@dimen/tamanho_logo"
+            android:layout_height="@dimen/tamanho_logo"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/espaco_grande"
+            android:contentDescription="@string/desc_previa_tema"
+            android:src="@drawable/img_logo" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupTema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_grande"
+            android:background="@drawable/bg_painel"
+            android:padding="@dimen/espaco_pequeno">
+
+            <RadioButton
+                android:id="@+id/radioNeon"
+                style="@style/OpcaoTema"
+                android:text="@string/tema_neon" />
+
+            <RadioButton
+                android:id="@+id/radioPastel"
+                style="@style/OpcaoTema"
+                android:text="@string/tema_pastel" />
+
+            <RadioButton
+                android:id="@+id/radioAcessivel"
+                style="@style/OpcaoTema"
+                android:text="@string/tema_acessivel" />
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/textDescricaoTema"
+            style="@style/Texto.Secundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_medio"
+            android:gravity="center"
+            tools:text="@string/descricao_tema_neon" />
+
+        <Button
+            android:id="@+id/buttonPronto"
+            style="@style/Botao.Neon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_grande"
+            android:text="@string/btn_pronto" />
+
+    </LinearLayout>
+
+</ScrollView>
